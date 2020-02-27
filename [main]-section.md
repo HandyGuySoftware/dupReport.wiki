@@ -1,5 +1,3 @@
-[main] section
-
 The [main] section contains the high-level program options for dupReport to run properly.
 
 ```

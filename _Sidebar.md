@@ -21,6 +21,7 @@
 ## Reporting
 ### [[headings] section](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bheadings%5D-section)  
 ### [[source-destination] sections](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bsource-destination%5D-sections)  
-### [[apprise] section - Apprise Push Notifications](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bapprise%5D-* ### [[report] section](https://github.com/HandyGuySoftware/dupReport/wiki/%5Breport%5D-section)  
+### [[apprise] section - Apprise Push Notifications](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bapprise%5D-Section---Apprise-Push-Notifications)  
+### [[report] section](https://github.com/HandyGuySoftware/dupReport/wiki/%5Breport%5D-section)  
 ### [Report Formats](https://github.com/HandyGuySoftware/dupReport/wiki/Report-Formats)  
 

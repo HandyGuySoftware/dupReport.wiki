@@ -1,5 +1,3 @@
-# How can I get started quickly?
-
 There's a **lot** of information below about how to install, configure, and run dupReport. But you probably don't want to read all that, you want to just start running the program! Here's the quick & dirty guide to get you started.
 
 1. Make sure Python 3.x is available and running on your system. For information on downloading and installing Python see the [Python Software Foundation web site](https://www.python.org/). 

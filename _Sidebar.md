@@ -1,5 +1,5 @@
-# [Home](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bapprise%5D-Section---Apprise-Push-Notifications)  
-# [Available Code Branches](https://github.com/HandyGuySoftware/dupReport/wiki/Available-Code-Branches)  
+## [Home](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bapprise%5D-Section---Apprise-Push-Notifications)  
+## [Available Code Branches](https://github.com/HandyGuySoftware/dupReport/wiki/Available-Code-Branches)  
 **Getting Started**
 * [What is it?](https://github.com/HandyGuySoftware/dupReport/wiki/What-is-it%3F)  
 * [Origin Story](https://github.com/HandyGuySoftware/dupReport/wiki/Origin-Story)  

@@ -1,21 +1,21 @@
-[Home] (https://github.com/HandyGuySoftware/dupReport/wiki)  
-[[apprise] Section Apprise Push Notifications] (https://github.com/HandyGuySoftware/dupReport/wiki/%5Bapprise%5D-Section---Apprise-Push-Notifications)  
-[headings] section
-[incoming] section
-[main] section
-[outgoing] section
-[report] section
-[source destination] sections
-Available Code Branches
-Command Line Options
-dupReport.rc Configuration
-First time Installation
-How can I get started quickly?
-Identifying Emails of Interest
-Origin Story
-Report Formats
-Running the Program After Installation
-Source Destination Pairs
-System Requirements
-Upgrading From a Previous Version
-What is it?
+[Home](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bapprise%5D-Section---Apprise-Push-Notifications)  
+[[apprise] Section Apprise Push Notifications](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bapprise%5D-Section---Apprise-Push-Notifications)  
+[[headings] section](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bheadings%5D-section)  
+[[incoming] section](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bincoming%5D-section)  
+[[main] section](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bincoming%5D-section)  
+[[outgoing] section](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bincoming%5D-section)  
+[[report] section](https://github.com/HandyGuySoftware/dupReport/wiki/%5Breport%5D-section)  
+[[source-destination] sections](https://github.com/HandyGuySoftware/dupReport/wiki/%5Bsource-destination%5D-sections)  
+[Available Code Branches](https://github.com/HandyGuySoftware/dupReport/wiki/Available-Code-Branches)  
+[Command Line Options](https://github.com/HandyGuySoftware/dupReport/wiki/Command-Line-Options)  
+[dupReport.rc Configuration](https://github.com/HandyGuySoftware/dupReport/wiki/dupReport.rc-Configuration)  
+[First time Installation](https://github.com/HandyGuySoftware/dupReport/wiki/First-time-Installation)  
+[How can I get started quickly?](https://github.com/HandyGuySoftware/dupReport/wiki/How-can-I-get-started-quickly%3F)  
+[Identifying Emails of Interest](https://github.com/HandyGuySoftware/dupReport/wiki/Identifying-Emails-of-Interest)  
+[Origin Story](https://github.com/HandyGuySoftware/dupReport/wiki/Origin-Story)  
+[Report Formats](https://github.com/HandyGuySoftware/dupReport/wiki/Report-Formats)  
+[Running the Program After Installation](https://github.com/HandyGuySoftware/dupReport/wiki/Running-the-Program-After-Installation)
+[Source Destination Pairs](https://github.com/HandyGuySoftware/dupReport/wiki/Source-Destination-Pairs)  
+[System Requirements](https://github.com/HandyGuySoftware/dupReport/wiki/System-Requirements)  
+[Upgrading From a Previous Version](https://github.com/HandyGuySoftware/dupReport/wiki/Upgrading-From-a-Previous-Version)  
+[What is it?](https://github.com/HandyGuySoftware/dupReport/wiki/What-is-it%3F)  
